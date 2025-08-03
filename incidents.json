@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Rnsomware Attack on Hospital",
+    "category": "Healthcare",
+    "date": "2025-07-20",
+    "summary": "A major hospital's systems were encrypted by ransomware, disrupting patient care.",
+    "details": "Attackers exploited a phishing email to gain access to the hospital's network, encrypting critical patient data and demanding a ransom. The hospital's IT team is working with authorities to restore systems and investigate the breach."
+  },
+  {
+    "id": 2,
+    "title": "Phishing Campaign Targets Bank Customers",
+    "category": "Finance",
+    "date": "2025-07-18",
+    "summary": "A widespread phishing campaign attempted to steal online banking credentials.",
+    "details": "Fake emails imitating the bank's official communication were sent to thousands of customers, urging them to verify their accounts. The bank has issued warnings and is monitoring for fraudulent activity."
+  },
+  {
+    "id": 3,
+    "title": "Zero-Day Exploit in Web Browser",
+    "category": "Technology",
+    "date": "2025-07-15",
+    "summary": "A critical zero-day vulnerability was discovered in a popular web browser.",
+    "details": "Security researchers found a flaw that allows remote code execution. Users are advised to update their browsers immediately. The vendor has released a patch."
+  }
+]

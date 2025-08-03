@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Orbitron:wght@600&family=Fira+Code&display=swap" rel="stylesheet">
+  <title>ForensiQ | Cyber Incident Reporting & Investigation System</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link rel="icon" href="logo.jpg" type="image/logo.jpg">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo-container">
+      <img src="logo.png" alt="Logo" class="logo">
+    </div>
+
+    <ul class="nav-menu">
+      <li><button class="test2" data-href="index.html">H o m e</button></li>
+      <li><button class="test2" data-href="about.html">A b o u t</button></li>
+      <li><button class="test2" data-href="service.html">S e r v i c e</button></li>
+      <li><button class="test2" data-href="alert.html">A l e r t s</button></li>
+      <li><button class="test2" data-href="report.html">R e p o r t</button></li>
+    </ul>
+
+    <div class="logo-container">
+      <img src="logo.png" alt="Logo" class="logo1">
+    </div>
+  </nav>
+
+  <!-- Loading Overlay -->
+  <div id="overlay">
+    <div class="terminal-loader">
+      <div class="terminal-header">
+        <div class="terminal-title">ForensiQ</div>
+        <div class="terminal-controls">
+          <div class="control close"></div>
+          <div class="control minimize"></div>
+          <div class="control maximize"></div>
+        </div>
+      </div>
+      <div id="text1">Loading...</div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+
+    <header>
+      <h1>
+        <span class="white">ForensiQ</span><br>
+        <span class="Gradient">Cyber Incident<br> Reporting & Investigation System</span>
+      </h1>
+      <br><br><br><br><br><br><br>
+      <div class="side-images">
+        <img src="photo1.jpg" class="image1" alt="Hacker Concept Image">
+        <img src="photo2.jpg" class="image2" alt="Hacker Concept Image">
+      </div>
+      <button id="theme-toggle" aria-label="Toggle dark/light mode">🌙/☀️ Theme</button>
+    </header>
+
+    <!-- Contact Form Section -->
+    <section id="contact-section">
+      <h2>Contact Us</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required autocomplete="name">
+        <span class="error" id="nameError"></span>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required autocomplete="email">
+        <span class="error" id="emailError"></span>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required></textarea>
+        <span class="error" id="messageError"></span>
+
+        <button type="submit">Send Message</button>
+        <div id="formSuccess" class="success" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section left">
+        <h3>Follow us on</h3>
+        <a href="#">Facebook</a><br>
+        <a href="#">Instagram</a><br>
+        <a href="#">LinkedIn</a><br>
+      </div>
+
+      <div class="footer-section right">
+        <h3>Contact us</h3>
+        <p>Email: Test@gmail.com</p>
+        <p>Phone: 076*******</p>
+      </div>
+    </div>
+
+    <p class="copyright">
+      © 2025 ForensiQ - Made by Inesh Bhashithya
+    </p>
+  </footer>
+
+</body>
+
+</html>

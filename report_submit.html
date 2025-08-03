@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit Incident Report | ForensiQ</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <style>
+    .report-form {
+      max-width: 500px;
+      margin: 3em auto;
+      background: #181818;
+      border-radius: 16px;
+      padding: 2em 2em 1em 2em;
+      box-shadow: 0 0 20px #00FFB3;
+      color: #fff;
+    }
+    .report-form label {
+      display: block;
+      margin-top: 1em;
+      font-weight: 600;
+      color: #00FFB3;
+    }
+    .report-form input, .report-form textarea, .report-form select {
+      width: 100%;
+      padding: 0.7em;
+      margin-top: 0.3em;
+      border-radius: 6px;
+      border: 1.5px solid #00FFB3;
+      background: #222;
+      color: #fff;
+      font-size: 1em;
+      outline: none;
+      transition: border 0.2s;
+    }
+    .report-form input:focus, .report-form textarea:focus, .report-form select:focus {
+      border: 2px solid #ff00c8;
+    }
+    .report-form button[type="submit"] {
+      margin-top: 1.5em;
+      background: #00FFB3;
+      color: #181818;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      padding: 0.8em 2em;
+      font-size: 1.1em;
+      cursor: pointer;
+      box-shadow: 0 0 10px #00FFB3;
+      transition: background 0.2s, color 0.2s;
+    }
+    .report-form button[type="submit"]:hover {
+      background: #ff00c8;
+      color: #fff;
+    }
+    .success {
+      color: #00FFB3;
+      font-size: 1.05em;
+      margin-top: 1em;
+      min-height: 1.2em;
+    }
+  </style>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const form = document.getElementById('incidentReportForm');
+      if(form) {
+        form.addEventListener('submit', function(e) {
+          e.preventDefault();
+          document.getElementById('formSuccess').textContent = 'Incident report submitted! (Demo only)';
+          form.reset();
+          setTimeout(()=>{document.getElementById('formSuccess').textContent = ''}, 4000);
+        });
+      }
+    });
+  </script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo-container">
+      <img src="logo.png" alt="Logo" class="logo">
+    </div>
+    <ul class="nav-menu">
+      <li><button class="test2" data-href="index.html">H o m e</button></li>
+      <li><button class="test2" data-href="about.html">A b o u t</button></li>
+      <li><button class="test2" data-href="service.html">S e r v i c e</button></li>
+      <li><button class="test2" data-href="alert.html">A l e r t s</button></li>
+      <li><button class="test2" data-href="report.html">R e p o r t</button></li>
+    </ul>
+    <div class="logo-container">
+      <img src="logo.png" alt="Logo" class="logo1">
+    </div>
+  </nav>
+  <div id="overlay">
+    <div class="terminal-loader">
+      <div class="terminal-header">
+        <div class="terminal-title">ForensiQ</div>
+        <div class="terminal-controls">
+          <div class="control close"></div>
+          <div class="control minimize"></div>
+          <div class="control maximize"></div>
+        </div>
+      </div>
+      <div id="text1">Loading...</div>
+    </div>
+  </div>
+  <main>
+    <form id="incidentReportForm" class="report-form" autocomplete="off">
+      <h2>Submit Incident Report</h2>
+      <label for="reporter">Your Name</label>
+      <input type="text" id="reporter" name="reporter" required>
+      <label for="email">Your Email</label>
+      <input type="email" id="email" name="email" required>
+      <label for="category">Category</label>
+      <select id="category" name="category" required>
+        <option value="">Select Category</option>
+        <option value="Malware">Malware</option>
+        <option value="Phishing">Phishing</option>
+        <option value="Data Breach">Data Breach</option>
+        <option value="DDoS Attack">DDoS Attack</option>
+        <option value="Vulnerability">Vulnerability</option>
+        <option value="Other">Other</option>
+      </select>
+      <label for="title">Incident Title</label>
+      <input type="text" id="title" name="title" required>
+      <label for="details">Incident Details</label>
+      <textarea id="details" name="details" rows="5" required></textarea>
+      <button type="submit">Submit Report</button>
+      <div id="formSuccess" class="success" role="status" aria-live="polite"></div>
+    </form>
+  </main>
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section left">
+        <h3>Follow us on</h3>
+        <a href="#">Facebook</a><br>
+        <a href="#">Instagram</a><br>
+        <a href="#">LinkedIn</a><br>
+      </div>
+      <div class="footer-section right">
+        <h3>Contact us</h3>
+        <p>Email: Test@gmail.com</p>
+        <p>Phone: 076*******</p>
+      </div>
+    </div>
+    <p class="copyright">
+      © 2025 ForensiQ - Made by Inesh Bhashithya
+    </p>
+  </footer>
+</body>
+</html>
